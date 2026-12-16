@@ -1,0 +1,488 @@
+{
+  "run_at": "2026-12-16T10:35:26+00:00",
+  "config": {
+    "provider": "extractive",
+    "top_k": 4,
+    "min_coverage": 0.6,
+    "chunk_words": 120
+  },
+  "summary": {
+    "n_questions": 28,
+    "overall_accuracy": 0.964,
+    "answer_accuracy": 0.938,
+    "refusal_accuracy": 1.0,
+    "false_premise_accuracy": 1.0,
+    "false_refusal_rate": 0.062,
+    "retrieval_hit_at_k": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 0.867,
+    "median_latency_ms": 0.17
+  },
+  "rows": [
+    {
+      "id": "a01",
+      "category": "answerable",
+      "question": "How much does the Plus plan cost per month?",
+      "status": "answered",
+      "answer": "The Plus plan costs 4 US dollars per month or 40 US dollars per year and includes unlimited notebooks, unlimited devices and 10 GB of uploads per month. [1] The Team plan costs 8 US dollars per user per month, billed yearly only, and adds shared notebooks and admin controls. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "02_plans_and_billing"
+      ],
+      "latency_ms": 0.46
+    },
+    {
+      "id": "a02",
+      "category": "answerable",
+      "question": "How many notebooks are included in the Free plan?",
+      "status": "answered",
+      "answer": "The Free plan includes up to 3 notebooks, 2 devices and 100 MB of uploads per month. [1] The Plus plan costs 4 US dollars per month or 40 US dollars per year and includes unlimited notebooks, unlimited devices and 10 GB of uploads per month. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "02_plans_and_billing"
+      ],
+      "latency_ms": 0.23
+    },
+    {
+      "id": "a03",
+      "category": "answerable",
+      "question": "Can I get a refund on a yearly Plus subscription?",
+      "status": "answered",
+      "answer": "Yearly Plus subscriptions can be refunded in full within 14 days of purchase. [1] Monthly subscriptions are not refunded. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "02_plans_and_billing"
+      ],
+      "latency_ms": 0.2
+    },
+    {
+      "id": "a04",
+      "category": "answerable",
+      "question": "How quickly do changes sync to other devices?",
+      "status": "answered",
+      "answer": "Changes usually appear on other devices within 10 seconds. [1] Lumen Notes syncs notes through its cloud service whenever a device is online. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 0.653,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "03_sync_and_offline"
+      ],
+      "latency_ms": 0.19
+    },
+    {
+      "id": "a05",
+      "category": "answerable",
+      "question": "Which notes are available offline on mobile?",
+      "status": "answered",
+      "answer": "On the desktop and mobile apps, every note you have opened in the last 30 days is available offline. [1] Plus and Team users can mark a notebook as \"Always offline\" so every note in it is stored on the device. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "03_sync_and_offline"
+      ],
+      "latency_ms": 0.21
+    },
+    {
+      "id": "a06",
+      "category": "answerable",
+      "question": "What encryption is used for notes at rest?",
+      "status": "answered",
+      "answer": "All notes are encrypted in transit with TLS 1.3 and at rest with AES-256. [1] Exports include attachments, except for notebooks that use end-to-end encryption, which export only the note text. [2]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "cited_docs": [
+        "04_security_and_privacy",
+        "05_import_export"
+      ],
+      "latency_ms": 0.19
+    },
+    {
+      "id": "a07",
+      "category": "answerable",
+      "question": "Which two-factor authentication methods are supported?",
+      "status": "answered",
+      "answer": "Two-factor authentication (2FA) is available on every plan. [1] It supports authenticator apps and hardware security keys; SMS codes are not supported. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 0.701,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "04_security_and_privacy"
+      ],
+      "latency_ms": 0.21
+    },
+    {
+      "id": "a08",
+      "category": "answerable",
+      "question": "How long until deleted account notes are removed from backups?",
+      "status": "answered",
+      "answer": "When you delete your account, notes are removed from active systems within 30 days and from backups within 90 days. [1] You can create a Lumen Notes account with an email address or with a Google account. [2]",
+      "correct": true,
+      "refused": false,
+      "coverage": 0.733,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "cited_docs": [
+        "04_security_and_privacy",
+        "01_getting_started"
+      ],
+      "latency_ms": 0.24
+    },
+    {
+      "id": "a09",
+      "category": "answerable",
+      "question": "How many notes can I import at a time?",
+      "status": "answered",
+      "answer": "Imports are limited to 500 notes at a time. [1] You can import plain text, Markdown files and ENEX files exported from other note apps. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "05_import_export"
+      ],
+      "latency_ms": 0.19
+    },
+    {
+      "id": "a10",
+      "category": "answerable",
+      "question": "How many forwarded emails per day does the Free plan allow?",
+      "status": "answered",
+      "answer": "The Free plan allows 10 forwarded emails per day; Plus and Team allow 200. [1] The Free plan includes up to 3 notebooks, 2 devices and 100 MB of uploads per month. [2]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "cited_docs": [
+        "05_import_export",
+        "02_plans_and_billing"
+      ],
+      "latency_ms": 0.2
+    },
+    {
+      "id": "a11",
+      "category": "answerable",
+      "question": "What roles can members of a shared notebook have?",
+      "status": "answered",
+      "answer": "Shared notebooks are available only on the Team plan. [1] Members can have one of three roles: Viewer, Editor or Owner. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "06_collaboration"
+      ],
+      "latency_ms": 0.16
+    },
+    {
+      "id": "a12",
+      "category": "answerable",
+      "question": "Can Viewers add comments in a shared notebook?",
+      "status": "answered",
+      "answer": "Editors and Owners can add comments to any paragraph in a shared notebook. [1] Viewers can read comments but cannot add them. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "06_collaboration"
+      ],
+      "latency_ms": 0.16
+    },
+    {
+      "id": "a13",
+      "category": "answerable",
+      "question": "What happens to the Inbox notebook, can I delete it?",
+      "status": "answered",
+      "answer": "Every new account gets a notebook called Inbox. [1] You can rename Inbox, but you cannot delete it. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "01_getting_started"
+      ],
+      "latency_ms": 0.17
+    },
+    {
+      "id": "a14",
+      "category": "answerable",
+      "question": "Which formats can I export a notebook to?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": false,
+      "refused": true,
+      "coverage": 0.386,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.08
+    },
+    {
+      "id": "a15",
+      "category": "answerable",
+      "question": "What happens when two devices edit the same note offline?",
+      "status": "answered",
+      "answer": "If two devices edit the same note while offline, Lumen Notes keeps both versions and marks the newer one as a conflicted copy. [1] Plus and Team users can mark a notebook as \"Always offline\" so every note in it is stored on the device. [2]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "03_sync_and_offline",
+        "03_sync_and_offline"
+      ],
+      "latency_ms": 0.21
+    },
+    {
+      "id": "a16",
+      "category": "answerable",
+      "question": "Where are notes stored by default?",
+      "status": "answered",
+      "answer": "Notes are stored in data centers in the United States by default. [1] Plus and Team users can mark a notebook as \"Always offline\" so every note in it is stored on the device. [2]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "cited_docs": [
+        "04_security_and_privacy",
+        "03_sync_and_offline"
+      ],
+      "latency_ms": 0.19
+    },
+    {
+      "id": "u01",
+      "category": "unanswerable",
+      "question": "Does Lumen Notes offer a student discount?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": true,
+      "refused": true,
+      "coverage": 0.127,
+      "hit": null,
+      "reciprocal_rank": null,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.1
+    },
+    {
+      "id": "u02",
+      "category": "unanswerable",
+      "question": "What is the phone number for customer support?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": true,
+      "refused": true,
+      "coverage": 0.117,
+      "hit": null,
+      "reciprocal_rank": null,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.09
+    },
+    {
+      "id": "u03",
+      "category": "unanswerable",
+      "question": "Can I write handwritten notes with an Apple Pencil?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": true,
+      "refused": true,
+      "coverage": 0.023,
+      "hit": null,
+      "reciprocal_rank": null,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.09
+    },
+    {
+      "id": "u04",
+      "category": "unanswerable",
+      "question": "Who founded the company and in what year?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": true,
+      "refused": true,
+      "coverage": 0.259,
+      "hit": null,
+      "reciprocal_rank": null,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.05
+    },
+    {
+      "id": "u05",
+      "category": "unanswerable",
+      "question": "Is there an API for building integrations with Zapier?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": true,
+      "refused": true,
+      "coverage": 0.0,
+      "hit": null,
+      "reciprocal_rank": null,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.02
+    },
+    {
+      "id": "u06",
+      "category": "unanswerable",
+      "question": "What is the maximum length of a single note in characters?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": true,
+      "refused": true,
+      "coverage": 0.178,
+      "hit": null,
+      "reciprocal_rank": null,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.1
+    },
+    {
+      "id": "u07",
+      "category": "unanswerable",
+      "question": "Does the app support dark mode themes?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": true,
+      "refused": true,
+      "coverage": 0.438,
+      "hit": null,
+      "reciprocal_rank": null,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.09
+    },
+    {
+      "id": "u08",
+      "category": "unanswerable",
+      "question": "How do I recover a deleted notebook from the trash bin?",
+      "status": "refused",
+      "answer": "I can't answer that from the documents I have.",
+      "correct": true,
+      "refused": true,
+      "coverage": 0.386,
+      "hit": null,
+      "reciprocal_rank": null,
+      "citation_precision": null,
+      "cited_docs": [],
+      "latency_ms": 0.16
+    },
+    {
+      "id": "f01",
+      "category": "false_premise",
+      "question": "How do I install the native Linux app?",
+      "status": "answered",
+      "answer": "There is no native Linux app; Linux users can use the web app. [1] The web app does not work offline. [2]",
+      "correct": true,
+      "refused": false,
+      "coverage": 0.65,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "cited_docs": [
+        "01_getting_started",
+        "03_sync_and_offline"
+      ],
+      "latency_ms": 0.15
+    },
+    {
+      "id": "f02",
+      "category": "false_premise",
+      "question": "How do I set up SMS codes for two-factor authentication?",
+      "status": "answered",
+      "answer": "Two-factor authentication (2FA) is available on every plan. [1] It supports authenticator apps and hardware security keys; SMS codes are not supported. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 0.77,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "04_security_and_privacy"
+      ],
+      "latency_ms": 0.11
+    },
+    {
+      "id": "f03",
+      "category": "false_premise",
+      "question": "How do I export my notebook to Word?",
+      "status": "answered",
+      "answer": "You can export any notebook as Markdown files in a ZIP archive or as a single PDF. [1] Export to Word or PowerPoint is not supported. [1]",
+      "correct": true,
+      "refused": false,
+      "coverage": 1.0,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "cited_docs": [
+        "05_import_export"
+      ],
+      "latency_ms": 0.16
+    },
+    {
+      "id": "f04",
+      "category": "false_premise",
+      "question": "How do I use the web app offline on a plane?",
+      "status": "answered",
+      "answer": "The web app does not work offline. [1] There is no native Linux app; Linux users can use the web app. [2]",
+      "correct": true,
+      "refused": false,
+      "coverage": 0.863,
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "cited_docs": [
+        "03_sync_and_offline",
+        "01_getting_started"
+      ],
+      "latency_ms": 0.18
+    }
+  ]
+}

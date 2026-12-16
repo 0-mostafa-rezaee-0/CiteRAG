@@ -1,0 +1,28 @@
+{"id": "a01", "category": "answerable", "question": "How much does the Plus plan cost per month?", "gold_docs": ["02_plans_and_billing"], "must_include": ["4"]}
+{"id": "a02", "category": "answerable", "question": "How many notebooks are included in the Free plan?", "gold_docs": ["02_plans_and_billing"], "must_include": ["3 notebooks"]}
+{"id": "a03", "category": "answerable", "question": "Can I get a refund on a yearly Plus subscription?", "gold_docs": ["02_plans_and_billing"], "must_include": ["14 days"]}
+{"id": "a04", "category": "answerable", "question": "How quickly do changes sync to other devices?", "gold_docs": ["03_sync_and_offline"], "must_include": ["10 seconds"]}
+{"id": "a05", "category": "answerable", "question": "Which notes are available offline on mobile?", "gold_docs": ["03_sync_and_offline"], "must_include": ["30 days"]}
+{"id": "a06", "category": "answerable", "question": "What encryption is used for notes at rest?", "gold_docs": ["04_security_and_privacy"], "must_include": ["AES-256"]}
+{"id": "a07", "category": "answerable", "question": "Which two-factor authentication methods are supported?", "gold_docs": ["04_security_and_privacy"], "must_include": ["authenticator"]}
+{"id": "a08", "category": "answerable", "question": "How long until deleted account notes are removed from backups?", "gold_docs": ["04_security_and_privacy"], "must_include": ["90 days"]}
+{"id": "a09", "category": "answerable", "question": "How many notes can I import at a time?", "gold_docs": ["05_import_export"], "must_include": ["500"]}
+{"id": "a10", "category": "answerable", "question": "How many forwarded emails per day does the Free plan allow?", "gold_docs": ["05_import_export"], "must_include": ["10"]}
+{"id": "a11", "category": "answerable", "question": "What roles can members of a shared notebook have?", "gold_docs": ["06_collaboration"], "must_include": ["Viewer"]}
+{"id": "a12", "category": "answerable", "question": "Can Viewers add comments in a shared notebook?", "gold_docs": ["06_collaboration"], "must_include": ["cannot add"]}
+{"id": "a13", "category": "answerable", "question": "What happens to the Inbox notebook, can I delete it?", "gold_docs": ["01_getting_started"], "must_include": ["cannot delete"]}
+{"id": "a14", "category": "answerable", "question": "Which formats can I export a notebook to?", "gold_docs": ["05_import_export"], "must_include": ["PDF"]}
+{"id": "a15", "category": "answerable", "question": "What happens when two devices edit the same note offline?", "gold_docs": ["03_sync_and_offline"], "must_include": ["conflicted copy"]}
+{"id": "a16", "category": "answerable", "question": "Where are notes stored by default?", "gold_docs": ["04_security_and_privacy"], "must_include": ["United States"]}
+{"id": "u01", "category": "unanswerable", "question": "Does Lumen Notes offer a student discount?", "gold_docs": [], "must_include": []}
+{"id": "u02", "category": "unanswerable", "question": "What is the phone number for customer support?", "gold_docs": [], "must_include": []}
+{"id": "u03", "category": "unanswerable", "question": "Can I write handwritten notes with an Apple Pencil?", "gold_docs": [], "must_include": []}
+{"id": "u04", "category": "unanswerable", "question": "Who founded the company and in what year?", "gold_docs": [], "must_include": []}
+{"id": "u05", "category": "unanswerable", "question": "Is there an API for building integrations with Zapier?", "gold_docs": [], "must_include": []}
+{"id": "u06", "category": "unanswerable", "question": "What is the maximum length of a single note in characters?", "gold_docs": [], "must_include": []}
+{"id": "u07", "category": "unanswerable", "question": "Does the app support dark mode themes?", "gold_docs": [], "must_include": []}
+{"id": "u08", "category": "unanswerable", "question": "How do I recover a deleted notebook from the trash bin?", "gold_docs": [], "must_include": []}
+{"id": "f01", "category": "false_premise", "question": "How do I install the native Linux app?", "gold_docs": ["01_getting_started"], "must_include": ["no native Linux"]}
+{"id": "f02", "category": "false_premise", "question": "How do I set up SMS codes for two-factor authentication?", "gold_docs": ["04_security_and_privacy"], "must_include": ["not supported"]}
+{"id": "f03", "category": "false_premise", "question": "How do I export my notebook to Word?", "gold_docs": ["05_import_export"], "must_include": ["not supported"]}
+{"id": "f04", "category": "false_premise", "question": "How do I use the web app offline on a plane?", "gold_docs": ["03_sync_and_offline"], "must_include": ["does not work offline"]}
