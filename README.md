@@ -5,6 +5,8 @@
   FastAPI · Next.js · BM25 written from scratch · evidence gate · pluggable LLM (offline, Ollama, any OpenAI-compatible API) · evaluation dashboard · CI quality gate
 </p>
 
+<p align="center"><b>Live demo:</b> <a href="https://citerag-psi.vercel.app">citerag-psi.vercel.app</a></p>
+
 <p align="center">
   <img alt="tests" src="https://img.shields.io/badge/tests-23%20passing-2E7D32">
   <img alt="refusal accuracy" src="https://img.shields.io/badge/refusal%20accuracy-100%25-2E7D32">
